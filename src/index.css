@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.bg-image{
+  background-image: url("https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?_gl=1*qptgqx*_ga*NTU5ODA0NDAuMTc2MDQyODA3OA..*_ga_8JE65Q40S6*czE3NjA0MjgwNzgkbzEkZzEkdDE3NjA0MjgwODYkajUyJGwwJGgw");
+  height: 90vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+}
